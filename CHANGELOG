@@ -1,3 +1,11 @@
+Changelog: 13-12-2026 22:12:35
+
+Fixed. The README's disclaimer is the suite's text again, as in bc250-windows's README. It lacked NVIDIA, FSR, FidelityFX, DirectX, DLSS, OptiScaler, Nagi, amdgpu-wddm and the closing sentence, and it said KytyPS5-Native where the suite says KytyPS5.
+
+Changelog: 13-12-2026 22:09:14
+
+Added. The repository has its own `CLAUDE.md`: what the repository is, its disclaimer, its release checklist and the owner's releases.
+
 Changelog: 13-12-2026 00:15:30
 
 Fixed. The README's title names this repository, bc250-windows-suite (owner, 13-12-2026).
