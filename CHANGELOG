@@ -1,3 +1,7 @@
+Changelog: 21-12-2026 16:43:01
+
+Added. The benchmark report has new results for Shadow of the Tomb Raider and Cyberpunk 2077, measured on 20 and 21-12-2026. They replace those of 18-12-2026. Its header is larger, has "Powered by" with the Nagi logo for Windows, and Red Dead Redemption 2 is gone from it. The page has a new design: the runs drawn as a landscape of light, the frame rates as rings and beams, stronger colors, the font Saira and the slogan at the top (owner, 21-12-2026).
+
 Changelog: 13-12-2026 22:12:35
 
 Fixed. The README's disclaimer is the suite's text again, as in bc250-windows's README. It lacked NVIDIA, FSR, FidelityFX, DirectX, DLSS, OptiScaler, Nagi, amdgpu-wddm and the closing sentence, and it said KytyPS5-Native where the suite says KytyPS5.
