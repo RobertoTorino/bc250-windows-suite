@@ -175,7 +175,14 @@ footer { height:120px; }
 }
 @media (max-width:1100px) { .winner { grid-template-columns:minmax(0,1fr); } }
 @media (max-width:900px) { .wrap { padding:0 20px; } .duels, .two { grid-template-columns:minmax(0,1fr); } .metric { grid-template-columns:minmax(0,1fr) auto; gap:12px; } .metric > div { grid-column:1 / -1; grid-row:2; } .beam { grid-template-columns:68px minmax(0,1fr) 62px; gap:10px; } .beam b { font-size:22px; } header p { font-size:19px; } .read { gap:22px; } .read b { font-size:46px; } .powered { margin-left:0; } }
-</style></head><body>
+</style><style>
+.site { border-bottom:1px solid #1c2130; font-family:"Saira", system-ui, sans-serif; }
+.site .inner { max-width:1320px; margin:0 auto; padding:24px 40px 20px; display:flex; flex-wrap:wrap; align-items:center; gap:10px 30px; }
+.site a { color:#8791a8; font-size:18px; font-weight:700; font-stretch:110%; text-decoration:none; }
+.site a:hover, .site a.on { color:#f3f6ff; } .site a.on { box-shadow:0 3px 0 #1e9bff; }
+.site .name { margin-right:auto; color:#f3f6ff; font-size:20px; font-stretch:115%; letter-spacing:.06em; text-transform:uppercase; }
+@media (max-width:900px) { .site .inner { padding:18px 20px 14px; } }
+</style></head><body><nav class="site"><div class="inner"><a class="name" href="../index.html">BC250 Windows Suite</a><a href="../index.html">Home</a><a href="../trend.html">Driver trend</a><a class="on" href="../results/benchmark-2026-12.html">Bazzite vs Windows</a><a href="https://robertotorino.github.io/bc250-windows/">Wiki</a><a href="https://github.com/RobertoTorino/bc250-windows">GitHub</a></div></nav>
 <!-- nagi-lockup-dark.svg is the Nagi logo of D-Ogi's amdgpu-wddm, https://github.com/D-Ogi/amdgpu-wddm
 (docs/media/nagi-lockup-dark.svg), unchanged. It is not under this suite's license. D-Ogi allowed its use in this suite
 on 19-12-2026.
